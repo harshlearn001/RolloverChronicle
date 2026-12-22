@@ -1,0 +1,52 @@
+{
+    "schema_version": 1,
+    "project": "RolloverChronicle",
+    "batch": {
+        "batch_id": "2026-12-29",
+        "purpose": "FORWARD_MONTHLY_REPORT",
+        "report_month": "2026-12",
+        "report_trade_date": "2026-12-29",
+        "expiry_trade_date": "2026-12-29",
+        "previous_month": "2026-11",
+        "previous_expiry_trade_date": "2026-11-23"
+    },
+    "calculation_rules": {
+        "instrument": "FUTSTK",
+        "required_history_months": 6,
+        "require_all_six_valid_months": true,
+        "rollover_expiries": 3,
+        "rank_method": "min",
+        "rounding_decimals": 2
+    },
+    "inputs": {
+        "current_cash": "data/batches/2026-12-29/04_SELECTION/CM_CURRENT/cm_equity_latest_20261229.csv",
+        "previous_cash": "data/batches/2026-12-29/04_SELECTION/CM_PREVIOUS/cm_equity_previous_20261123.csv",
+        "current_futures": "data/batches/2026-12-29/04_SELECTION/FO_CURRENT/fo_futures_latest_20261229.csv"
+    },
+    "historical_fo_snapshots": [
+        {"month": "2026-06", "trade_date": "2026-06-30", "file": "data/batches/2026-12-29/04_SELECTION/FO_HISTORY/fo_futures_20260630.csv"},
+        {"month": "2026-07", "trade_date": "2026-07-28", "file": "data/batches/2026-12-29/04_SELECTION/FO_HISTORY/fo_futures_20260728.csv"},
+        {"month": "2026-08", "trade_date": "2026-08-25", "file": "data/batches/2026-12-29/04_SELECTION/FO_HISTORY/fo_futures_20260825.csv"},
+        {"month": "2026-09", "trade_date": "2026-09-29", "file": "data/batches/2026-12-29/04_SELECTION/FO_HISTORY/fo_futures_20260929.csv"},
+        {"month": "2026-10", "trade_date": "2026-10-27", "file": "data/batches/2026-12-29/04_SELECTION/FO_HISTORY/fo_futures_20261027.csv"},
+        {"month": "2026-11", "trade_date": "2026-11-23", "file": "data/batches/2026-12-29/04_SELECTION/FO_HISTORY/fo_futures_20261123.csv"}
+    ],
+    "previous_month_snapshot": {
+        "month": "2026-11",
+        "trade_date": "2026-11-23",
+        "file": "data/batches/2026-12-29/04_SELECTION/FO_HISTORY/fo_futures_20261123.csv"
+    },
+    "outputs": {
+        "features_dir": "data/batches/2026-12-29/05_ROLLOVER_FEATURES",
+        "final_report": "data/batches/2026-12-29/05_ROLLOVER_FEATURES/01_final_rollover_report_20261229.csv"
+    },
+    "final_column_labels": {
+        "current_rollover": "ROLLOVER_DEC_2026",
+        "average_rollover": "AVG_ROLL_6M",
+        "current_rollover_cost": "ROLLOVER_COST_DEC_2026",
+        "average_rollover_cost": "AVG_COST_6M",
+        "previous_rollover": "ROLLOVER_NOV_2026",
+        "previous_rollover_cost": "ROLLOVER_COST_NOV_2026"
+    },
+    "input_status": "PENDING_EOD_DATA_AND_AUDIT"
+}

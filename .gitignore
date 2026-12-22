@@ -1,0 +1,35 @@
+﻿# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Market datasets and downloaded archives
+/data/batches/
+/data/**/*.csv
+/data/**/*.zip
+
+# Keep the corporate-action reference registry
+/data/reference/*
+!/data/reference/corporate_action_exceptions.json
+
+# Generated output and runtime files
+/reports/
+/logs/
+/backups/
+
+# Temporary exporter files
+.rollover_export_*/
+.rollover_stage_*/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,29 @@
+﻿{
+  "schema_version": 1,
+  "description": "Documented corporate-action exceptions for rollover calculations.",
+  "records": [
+    {
+      "record_id": "VEDL_20260428_CORPORATE_ACTION",
+      "symbol": "VEDL",
+      "trade_date": "2026-04-28",
+      "affected_metrics": [
+        "ROLLOVER",
+        "ROLLOVER_COST"
+      ],
+      "status": "CORPORATE_ACTION_EXCLUDED",
+      "reason": "The VEDL corporate action revised the actual expiry of subsequent monthly contracts to 2026-04-29. The April 28 historical observation is excluded from both rollover percentage and rollover cost calculations. Original expiry and actual expiry metadata must remain preserved.",
+      "source_documents": [
+        {
+          "issuer": "NSE Clearing",
+          "document_number": "NCL/CMPT/73864",
+          "published_date": "2026-04-23"
+        },
+        {
+          "issuer": "National Stock Exchange",
+          "document_number": "NSE/FAOP/73857",
+          "published_date": "2026-04-22"
+        }
+      ]
+    }
+  ]
+}
